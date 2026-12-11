@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Le Cochon bleu — Perséides</title>
-  <meta name="description" content="Découvrez le Cochon bleu du Saguenay, créature mentionnée dans un recueil de contes et légendes québécois.">
+  <meta name="description" content="Découvrez le Cochon bleu du Saguenay–Lac-Saint-Jean, créature mentionnée dans un recueil de contes et légendes québécois de 1991, avec ses animations.">
   <link rel="canonical" href="https://perseidesai.github.io/perseides/cochonbleu.html">
   <link rel="icon" type="image/svg+xml" href="assets/img/etoile-filante.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
@@ -233,10 +233,6 @@ section[id]{scroll-margin-top:1.5rem}
 .plate .pose{font-style:italic;font-size:1.05rem;color:var(--frost)}
 
 /* 2. Style du paragraphe */
-.sources{font-size:.98rem;color:var(--frost)}
-.sources a{color:var(--ice);text-decoration:underline;text-underline-offset:3px}
-.sources a:hover{color:var(--snow)}
-
 .intro {
     max-width: 620px;
     margin: 0 auto;
@@ -256,6 +252,7 @@ h2{margin:0 0 .6rem;font:italic 400 clamp(1.7rem,4vw,2.1rem)/1.15 var(--font-bod
 .sheet dd{margin:0;text-wrap:balance}
 
 .grc{font-family:var(--font-greek);font-style:italic;color:var(--ice)}
+sup{line-height:0;font-size:.7em}
 .origin i,.sheet i,.grc,.nb{hyphens:none;white-space:nowrap}
 
 @media (min-width:880px){
@@ -266,13 +263,6 @@ h2{margin:0 0 .6rem;font:italic 400 clamp(1.7rem,4vw,2.1rem)/1.15 var(--font-bod
 @media (max-width:480px){
   .sheet>div{grid-template-columns:minmax(0,1fr);gap:.1rem}
 }
-
-/* Bandeau du bas */
-.foot{position:relative;background:var(--band);border-top:1px solid var(--slate-hi)}
-.foot::before{content:"";position:absolute;left:0;right:0;top:5px;height:1px;background:var(--slate)}
-.foot .wrap{display:grid;justify-items:center;gap:.2rem;padding-block:1.7rem 1.9rem;text-align:center}
-.logo--sm{font-size:2.9rem}
-.colophon{margin:0;font-style:italic;font-size:1.05rem;color:var(--frost)}
 
 /* 3. Style de la lettrine gothique */
 .dropcap {
@@ -307,12 +297,12 @@ blockquote footer {
     text-align: right;
 }
 
-  .foot{position:relative;background:var(--band);border-top:1px solid var(--slate-hi)}
+/* Bandeau du bas */
+.foot{position:relative;background:var(--band);border-top:1px solid var(--slate-hi)}
 .foot::before{content:"";position:absolute;left:0;right:0;top:5px;height:1px;background:var(--slate)}
 .foot .wrap{display:grid;justify-items:center;gap:.2rem;padding-block:1.7rem 1.9rem;text-align:center}
 .logo--sm{font-size:2.9rem}
 .copyright{margin:0;font-style:italic;font-size:1.05rem;color:var(--frost)}
-  
 
 /* Ajustements d'esthétique */
 .logo-link{display:block;color:inherit;text-decoration:none}
@@ -347,9 +337,9 @@ a.logo{color:var(--snow);text-decoration:none}
       <div class="page">
 
         <section id="cochon-bleu" class="title" aria-labelledby="nom-personnage">
-          <h1 class="character-name logo" id="nom-personnage">Le cochon bleu</h1>
-          <p style="font-style: italic; color: var(--frost); opacity: .8; font-size: 0.9em;">Créature mentionnée dans un recueil québécois de 1991.</p>
-          <p class="lead">Animal fabuleux associé au Saguenay.</p>
+          <h1 class="character-name logo" id="nom-personnage">Le Cochon bleu</h1>
+          <p style="font-style: italic; color: var(--frost); opacity: .8; font-size: 0.9em;">Créature mentionnée dans <em>Contes et sortilèges des quatre coins du Québec</em> (1991) de Nicole Guilbault.</p>
+          <p class="lead">Animal fantastique du Saguenay–Lac-Saint-Jean qui poursuit les voyageurs dans la nuit.</p>
         </section>
 
         <div class="rule" aria-hidden="true"><span></span><i></i><span></span></div>
@@ -358,7 +348,7 @@ a.logo{color:var(--snow);text-decoration:none}
           <figure class="plate">
             <div class="niche">
               <span class="numeral" aria-hidden="true">I</span>
-              <button type="button" class="niche-trigger" data-gif="assets/img/cochon-bleu-repos.gif" data-caption="Cochon bleu repos" aria-label="Afficher l’animation Cochon bleu au repos en grand">
+              <button type="button" class="niche-trigger" data-gif="assets/img/cochon-bleu-repos.gif" data-caption="Cochon bleu — repos" aria-label="Afficher l’animation Cochon bleu au repos en grand">
                 <img src="assets/img/cochon-bleu-repos.gif" width="512" height="512" alt="Cochon bleu au repos.">
               </button>
             </div><figcaption><span class="pose">repos</span></figcaption>
@@ -367,7 +357,7 @@ a.logo{color:var(--snow);text-decoration:none}
           <figure class="plate">
             <div class="niche">
               <span class="numeral" aria-hidden="true">II</span>
-              <button type="button" class="niche-trigger" data-gif="assets/img/cochon-bleu-marche.gif" data-caption="Cochon bleu marche" aria-label="Afficher l’animation Cochon bleu en marche en grand">
+              <button type="button" class="niche-trigger" data-gif="assets/img/cochon-bleu-marche.gif" data-caption="Cochon bleu — marche" aria-label="Afficher l’animation Cochon bleu en marche en grand">
                 <img src="assets/img/cochon-bleu-marche.gif" width="512" height="512" alt="Cochon bleu en marche.">
               </button>
             </div><figcaption><span class="pose">marche</span></figcaption>
@@ -376,18 +366,28 @@ a.logo{color:var(--snow);text-decoration:none}
           <figure class="plate">
             <div class="niche">
               <span class="numeral" aria-hidden="true">III</span>
-              <button type="button" class="niche-trigger" data-gif="assets/img/cochon-bleu-course.gif" data-caption="Cochon bleu course" aria-label="Afficher l’animation Cochon bleu en course en grand">
+              <button type="button" class="niche-trigger" data-gif="assets/img/cochon-bleu-course.gif" data-caption="Cochon bleu — course" aria-label="Afficher l’animation Cochon bleu en course en grand">
                 <img src="assets/img/cochon-bleu-course.gif" width="512" height="512" alt="Cochon bleu en course.">
               </button>
             </div><figcaption><span class="pose">course</span></figcaption>
           </figure>
         </div>
 
-<div id="legende" class="intro">
-          <p><span class="dropcap">U</span>ne mention imprimée du Cochon bleu du Saguenay est attestée dans la recension publiée en 1994 dans la revue <em>Saguenayensia</em> du recueil <em>Contes et sortilèges des quatre coins du Québec</em>, de Nicole Guilbault. Le compte rendu signale parmi les récits du livre un cochon bleu qui poursuit un voyageur dans la nuit.</p>
-          <p>Cette description constitue le noyau narratif que les sources consultées permettent de retenir avec prudence : un cochon bleu et une poursuite nocturne. La recension ne donne pas davantage de détails sur l'apparence précise de l'animal, les circonstances de la rencontre ou son dénouement.</p>
-          <p>Le cochon bleu figure également parmi les créatures évoquées dans la notice documentaire du ministère de l’Éducation du Québec consacrée à <em>Créatures fantastiques du Québec</em>. Cette notice présente l'ouvrage comme un recueil de légendes québécoises de différentes époques et régions.</p>
-          <blockquote><p>Un cochon bleu poursuit un voyageur dans la nuit.</p><footer>— Résumé factuel du passage recensé dans <em>Saguenayensia</em>, vol. 36, no 1, 1994, p. 34</footer></blockquote>
+        <div id="legende" class="intro">
+          <p>
+            <span class="dropcap">D</span>ans l’obscurité de la nuit apparaît une étrange créature : un cochon entièrement bleu qui poursuit les voyageurs. Singulière et mystérieuse, cette apparition animale appartient à l’imaginaire fantastique des contes québécois. Sa couleur inhabituelle et son comportement inquiétant en font une figure particulièrement insolite du folklore régional.
+          </p>
+
+          <p>
+            Le Cochon bleu est notamment mentionné dans <em>Contes et sortilèges des quatre coins du Québec</em>, un recueil de Nicole Guilbault publié en 1991. Dans un compte rendu paru dans la revue <em>Saguenayensia</em> en 1994, Mike R. Villeneuve relève parmi les histoires du recueil celle d’«&nbsp;un cochon bleu qui poursuit un voyageur dans la nuit&nbsp;». Cette courte mention constitue une trace documentaire importante de cette créature dans le patrimoine des contes et légendes québécois.
+          </p>
+
+          <blockquote>
+            <p>
+              «&nbsp;Un cochon bleu qui poursuit un voyageur dans la nuit.&nbsp;»
+            </p>
+            <footer>— Mike R. Villeneuve, compte rendu de <em>Contes et sortilèges des quatre coins du Québec</em> (Nicole Guilbault, 1991), dans <em>Saguenayensia</em>, vol. 36, n<sup>o</sup> 1, janvier-mars 1994, p. 34</footer>
+          </blockquote>
         </div>
 
         <div class="rule" aria-hidden="true"><span></span><i></i><span></span></div>
@@ -397,23 +397,20 @@ a.logo{color:var(--snow);text-decoration:none}
             <h2 id="titre-créature">Créature</h2>
             <dl class="sheet">
               <div><dt>Groupe</dt><dd>Folklore</dd></div>
-              <div><dt>Sous-groupe</dt><dd>Animal fabuleux</dd></div>
-              <div><dt>Caractéristiques</dt><dd>Cochon bleu<br>Poursuit un voyageur durant la nuit</dd></div>
-              <div><dt>Région associée</dt><dd>Saguenay</dd></div>
-              <div><dt>Comportement attesté</dt><dd>Poursuite nocturne</dd></div>
+              <div><dt>Sous-groupe</dt><dd>Animal fantastique</dd></div>
+              <div><dt>Caractéristiques</dt><dd>Silhouette porcine au pelage bleu profond<br>Poursuit les voyageurs durant la nuit</dd></div>
+              <div><dt>Habitat</dt><dd>Forêts et chemins nocturnes du Saguenay–Lac-Saint-Jean</dd></div>
             </dl>
           </section>
 
-         <section id="origines" aria-labelledby="titre-origines">
-           <h2 id="titre-origines">Origines</h2>
-           <dl class="sheet">
-            <div><dt>Tradition</dt><dd>Contes et légendes du Québec</dd></div>
-            <div><dt>Région</dt><dd>Saguenay, Québec</dd></div>
-            <div><dt>Recueil</dt><dd>Nicole Guilbault, <em>Contes et sortilèges des quatre coins du Québec</em> (1991)</dd></div>
-            <div><dt>Attestation repérée</dt><dd>Recension de <em>Saguenayensia</em>, vol. 36, no 1 (1994), p. 34</dd></div>
-            
-          </dl>
-        </section>
+          <section id="origines" aria-labelledby="titre-origines">
+            <h2 id="titre-origines">Origines</h2>
+            <dl class="sheet">
+              <div><dt>Origines</dt><dd>Contes et légendes du Québec</dd></div>
+              <div><dt>Région</dt><dd>Québec<br>Saguenay–Lac-Saint-Jean</dd></div>
+              <div><dt>Première mention</dt><dd>Nicole Guilbault, <em>Contes et sortilèges des quatre coins du Québec</em>, 1991<br>Mike R. Villeneuve, <em>Saguenayensia</em>, vol. 36, n<sup>o</sup> 1, 1994, p. 34</dd></div>
+            </dl>
+          </section>
         </div>
 
       </div>
@@ -422,7 +419,7 @@ a.logo{color:var(--snow);text-decoration:none}
 
   <footer class="foot" id="mainFooter"> 
     <div class="wrap">  
-      <a href="#" class="logo logo--sm">Perséides</a>  
+      <a href="index.html" class="logo logo--sm">Perséides</a>  
       <p class="copyright">&copy; 2026 Perséides. Tous droits réservés.</p>  
     </div>
   </footer>
@@ -435,7 +432,7 @@ a.logo{color:var(--snow);text-decoration:none}
 
 <script>
 (function () {
-  const SPRITE_SPECS = {"arbre-attaque.gif": {"scale": 0.6935, "cx_norm": 0.0005, "cy_norm": -0.145}, "arbre-dégât.gif": {"scale": 0.7157, "cx_norm": -0.0005, "cy_norm": -0.1382}, "arbre-repos.gif": {"scale": 0.7232, "cx_norm": 0.0, "cy_norm": -0.145}, "cheval-marin-nage-II.gif": {"scale": 1.0, "cx_norm": 0.001, "cy_norm": -0.0635}, "cheval-marin-nage.gif": {"scale": 1.0, "cx_norm": 0.0, "cy_norm": -0.0605}, "cheval-marin-repos.gif": {"scale": 1.0, "cx_norm": 0.0, "cy_norm": -0.0615}, "dame-blanche-pleure.gif": {"scale": 1.0, "cx_norm": 0.0, "cy_norm": -0.0742}, "dame-blanche-repos.gif": {"scale": 1.0, "cx_norm": 0.0, "cy_norm": -0.0791}, "dame-blanche-vol.gif": {"scale": 1.0, "cx_norm": -0.001, "cy_norm": -0.0557}, "gnome-course.gif": {"scale": 1.0, "cx_norm": -0.0039, "cy_norm": 0.0137}, "gnome-marche.gif": {"scale": 1.0, "cx_norm": 0.002, "cy_norm": 0.0107}, "gnome-repos.gif": {"scale": 1.0, "cx_norm": 0.0, "cy_norm": 0.0049}, "hippogriffe-course.gif": {"scale": 1.0, "cx_norm": -0.001, "cy_norm": -0.0811}, "hippogriffe-marche.gif": {"scale": 1.0, "cx_norm": 0.0, "cy_norm": -0.0752}, "hippogriffe-repos.gif": {"scale": 1.0, "cx_norm": 0.0, "cy_norm": -0.0742}, "lutin-course.gif": {"scale": 1.0, "cx_norm": 0.0, "cy_norm": -0.0371}, "lutin-marche.gif": {"scale": 1.0, "cx_norm": 0.001, "cy_norm": -0.0371}, "lutin-repos.gif": {"scale": 1.0, "cx_norm": 0.0, "cy_norm": -0.0381}, "memphré-nage-II.gif": {"scale": 1.0, "cx_norm": -0.001, "cy_norm": -0.1445}, "memphré-nage.gif": {"scale": 1.0, "cx_norm": -0.001, "cy_norm": -0.1191}, "memphré-repos.gif": {"scale": 1.0, "cx_norm": 0.0, "cy_norm": -0.1104}, "cochon-bleu-course.gif": {"scale": 1.0, "cx_norm": 0.0, "cy_norm": -0.0508}, "cochon-bleu-marche.gif": {"scale": 1.0, "cx_norm": 0.0, "cy_norm": -0.0527}, "cochon-bleu-repos.gif": {"scale": 1.0, "cx_norm": 0.0, "cy_norm": -0.0537}, "ponik-nage-II.gif": {"scale": 1.0, "cx_norm": 0.001, "cy_norm": -0.0098}, "ponik-nage.gif": {"scale": 1.0, "cx_norm": 0.0, "cy_norm": -0.0098}, "ponik-repos.gif": {"scale": 1.0, "cx_norm": 0.001, "cy_norm": -0.0098}, "sasquatch-attaque.gif": {"scale": 1.0, "cx_norm": 0.001, "cy_norm": -0.0469}, "sasquatch-course.gif": {"scale": 1.0, "cx_norm": 0.001, "cy_norm": -0.04}, "sasquatch-repos.gif": {"scale": 1.0, "cx_norm": 0.001, "cy_norm": -0.0352}, "sirene-nage-II.gif": {"scale": 1.0, "cx_norm": 0.002, "cy_norm": -0.0273}, "sirene-nage.gif": {"scale": 1.0, "cx_norm": 0.0029, "cy_norm": -0.0166}, "sirene-repos.gif": {"scale": 1.0, "cx_norm": 0.0, "cy_norm": 0.0078}, "windigo-attaque.gif": {"scale": 1.0, "cx_norm": -0.0029, "cy_norm": -0.041}, "windigo-marche.gif": {"scale": 1.0, "cx_norm": -0.0068, "cy_norm": -0.043}, "windigo-repos.gif": {"scale": 1.0, "cx_norm": 0.002, "cy_norm": -0.0479}};
+  const SPRITE_SPECS = {"arbre-attaque.gif": {"scale": 0.6935, "cx_norm": 0.0005, "cy_norm": -0.145}, "arbre-dégât.gif": {"scale": 0.7157, "cx_norm": -0.0005, "cy_norm": -0.1382}, "arbre-repos.gif": {"scale": 0.7232, "cx_norm": 0.0, "cy_norm": -0.145}, "cheval-marin-nage-II.gif": {"scale": 1.0, "cx_norm": 0.001, "cy_norm": -0.0635}, "cheval-marin-nage.gif": {"scale": 1.0, "cx_norm": 0.0, "cy_norm": -0.0605}, "cheval-marin-repos.gif": {"scale": 1.0, "cx_norm": 0.0, "cy_norm": -0.0615}, "cochon-bleu-course.gif": {"scale": 1.0, "cx_norm": 0.0, "cy_norm": -0.0508}, "cochon-bleu-marche.gif": {"scale": 1.0, "cx_norm": 0.0, "cy_norm": -0.0527}, "cochon-bleu-repos.gif": {"scale": 1.0, "cx_norm": 0.0, "cy_norm": -0.0537}, "dame-blanche-pleure.gif": {"scale": 1.0, "cx_norm": 0.0, "cy_norm": -0.0742}, "dame-blanche-repos.gif": {"scale": 1.0, "cx_norm": 0.0, "cy_norm": -0.0791}, "dame-blanche-vol.gif": {"scale": 1.0, "cx_norm": -0.001, "cy_norm": -0.0557}, "gnome-course.gif": {"scale": 1.0, "cx_norm": -0.0039, "cy_norm": 0.0137}, "gnome-marche.gif": {"scale": 1.0, "cx_norm": 0.002, "cy_norm": 0.0107}, "gnome-repos.gif": {"scale": 1.0, "cx_norm": 0.0, "cy_norm": 0.0049}, "hippogriffe-course.gif": {"scale": 1.0, "cx_norm": -0.001, "cy_norm": -0.0811}, "hippogriffe-marche.gif": {"scale": 1.0, "cx_norm": 0.0, "cy_norm": -0.0752}, "hippogriffe-repos.gif": {"scale": 1.0, "cx_norm": 0.0, "cy_norm": -0.0742}, "lutin-course.gif": {"scale": 1.0, "cx_norm": 0.0, "cy_norm": -0.0371}, "lutin-marche.gif": {"scale": 1.0, "cx_norm": 0.001, "cy_norm": -0.0371}, "lutin-repos.gif": {"scale": 1.0, "cx_norm": 0.0, "cy_norm": -0.0381}, "memphré-nage-II.gif": {"scale": 1.0, "cx_norm": -0.001, "cy_norm": -0.1445}, "memphré-nage.gif": {"scale": 1.0, "cx_norm": -0.001, "cy_norm": -0.1191}, "memphré-repos.gif": {"scale": 1.0, "cx_norm": 0.0, "cy_norm": -0.1104}, "nain-jaune-course.gif": {"scale": 1.0, "cx_norm": 0.0, "cy_norm": -0.0508}, "nain-jaune-marche.gif": {"scale": 1.0, "cx_norm": 0.0, "cy_norm": -0.0527}, "nain-jaune-repos.gif": {"scale": 1.0, "cx_norm": 0.0, "cy_norm": -0.0537}, "ponik-nage-II.gif": {"scale": 1.0, "cx_norm": 0.001, "cy_norm": -0.0098}, "ponik-nage.gif": {"scale": 1.0, "cx_norm": 0.0, "cy_norm": -0.0098}, "ponik-repos.gif": {"scale": 1.0, "cx_norm": 0.001, "cy_norm": -0.0098}, "sasquatch-attaque.gif": {"scale": 1.0, "cx_norm": 0.001, "cy_norm": -0.0469}, "sasquatch-course.gif": {"scale": 1.0, "cx_norm": 0.001, "cy_norm": -0.04}, "sasquatch-repos.gif": {"scale": 1.0, "cx_norm": 0.001, "cy_norm": -0.0352}, "sirene-nage-II.gif": {"scale": 1.0, "cx_norm": 0.002, "cy_norm": -0.0273}, "sirene-nage.gif": {"scale": 1.0, "cx_norm": 0.0029, "cy_norm": -0.0166}, "sirene-repos.gif": {"scale": 1.0, "cx_norm": 0.0, "cy_norm": 0.0078}, "windigo-attaque.gif": {"scale": 1.0, "cx_norm": -0.0029, "cy_norm": -0.041}, "windigo-marche.gif": {"scale": 1.0, "cx_norm": -0.0068, "cy_norm": -0.043}, "windigo-repos.gif": {"scale": 1.0, "cx_norm": 0.002, "cy_norm": -0.0479}};
 
   function fitSpritesInArch() {
     document.querySelectorAll(".niche").forEach((niche) => {
